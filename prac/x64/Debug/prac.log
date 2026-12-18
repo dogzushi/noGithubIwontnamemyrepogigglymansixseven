@@ -1,0 +1,4 @@
+﻿  mainfunctions.cpp
+D:\ITU 26\Programming Fundas\sem 01\finalprac\prac\mainfunctions.cpp(91,1): warning C4715: 'searchStudent': not all control paths return a value
+D:\ITU 26\Programming Fundas\sem 01\finalprac\prac\mainfunctions.cpp(109,1): warning C4715: 'classAverage': not all control paths return a value
+  prac.vcxproj -> D:\ITU 26\Programming Fundas\sem 01\finalprac\prac\x64\Debug\prac.exe

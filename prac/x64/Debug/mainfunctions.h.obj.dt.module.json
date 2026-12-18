@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "prac\\x64\\Debug\\mainfunctions.obj",
+            "outputs": [
+                "prac\\x64\\Debug\\mainfunctions.h.obj.dt.module.json",
+                "prac\\x64\\Debug\\mainfunctions.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
